@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La multi ani, iubito!</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Soft, romantic background gradient */
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 3rem 4rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(225, 190, 231, 0.5);
+            max-width: 600px;
+            text-align: center;
+            z-index: 10;
+            /* Smooth entrance animation */
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: #d81b60;
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            color: #5c001e;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        /* Floating background details */
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            color: rgba(216, 27, 96, 0.15);
+            animation: float 6s infinite ease-in-out;
+        }
+
+        /* Animation Keyframes */
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background decorations -->
+    <div class="heart" style="top: 15%; left: 15%; animation-delay: 0s;">❤️</div>
+    <div class="heart" style="top: 75%; left: 10%; animation-delay: 2s;">❤️</div>
+    <div class="heart" style="top: 35%; left: 85%; animation-delay: 1s;">❤️</div>
+    <div class="heart" style="top: 80%; left: 80%; animation-delay: 3s;">❤️</div>
+    <div class="heart" style="top: 10%; left: 50%; animation-delay: 1.5s;">❤️</div>
+
+    <!-- The Central Message Card -->
+    <div class="card">
+        <h1>Bravo, scumpo! Ai ajuns departe!</h1>
+        
+        <p>
+            Deni, te iubesc enorm. Ai scris atat de mult in acest mic carnetel care sper ca te-a ajutat sa iti mai limpezesti gandurile si sa iti structurezi
+          gandurile incat meriti o mica recompensa: 50 de lei!. 
+            Da mesaj la acest numar de telefon pentru a primi ceea ce e al tau, felicitari scumpa mea minunata: 0733 315 352.
+        </p>
+        
+        <p>Te iubesc enorm scumpa mea, tine capul sus mereu si oricand ai nevoie de ajutor cu orice da mesaj la acest numar de telefon si totul de va rezolva,
+           orice problema, chiar si cea mai mare: 0733 315 352.
+            Continua sa fii persoana minunata care este o inspiratie pentru toti cei de langa ea!</p>
+        
+        <p style="margin-top: 2.5rem; font-style: italic; color: #d81b60;">Cu multa iubire,</p>
+        <p style="font-weight: bold; color: #d81b60; font-size: 1.2rem;">Serbi</p>
+    </div>
+</body>
+</html>
